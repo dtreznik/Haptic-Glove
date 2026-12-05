@@ -8,6 +8,8 @@ The Haptic Glove is a personal engineering project exploring the intersection of
 
 The current prototype tracks individual finger movements using a combination of magnetic sensing and inertial measurement. Sensor data is transmitted from an ESP32 to a Unity application, where custom C# scripts translate the incoming measurements into real-time virtual finger movements.
 
+A demonstration of the glove can be found at https://youtube.com/shorts/P4UyUpAZBIU
+
 ## Features
 
 - **Five-Finger Tracking:** Independently tracks the movement of all five fingers.
